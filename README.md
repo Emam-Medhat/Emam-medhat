@@ -26,5 +26,3 @@ I’m Emam Medhat, a Full-Stack Web Developer specializing in Laravel and Vue.js
 [![](https://visitcount.itsvg.in/api?id=Emam-medhat&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!-- emam-ai: end-to-end proof of the GitHub loop -->
